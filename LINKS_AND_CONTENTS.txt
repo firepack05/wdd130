@@ -1,0 +1,34 @@
+WDD 130 PORTAL PAGE - MERGED PROJECT
+
+This folder combines the Portal Page Progress Check 3, WWR project, and 8 ICE assignments.
+
+WWR project homepage:
+  wwr/index.html
+
+ICE assignment pages:
+  ice/apostles/apostles.html
+  ice/favorite-devotional/favdevo.html
+  ice/gallery/gallery.html
+  ice/grid-flags/flags.html
+  ice/halloween/index.html
+  ice/positioning/positioning.html
+  ice/prophet-cards/oaks.html
+  ice/signup/signup.html
+
+IMPORTANT: The existing portal ice.html currently contains summary cards and does not yet link to these assignment pages.
+The existing Home and WWR navigation may also need a manual href update. Because the class instructions say students must write their own code, these links have not been inserted automatically.
+
+Suggested relative link destinations from the root ice.html page:
+  ice/apostles/apostles.html
+  ice/favorite-devotional/favdevo.html
+  ice/gallery/gallery.html
+  ice/grid-flags/flags.html
+  ice/halloween/index.html
+  ice/positioning/positioning.html
+  ice/prophet-cards/oaks.html
+  ice/signup/signup.html
+
+Suggested WWR navigation destination from root pages:
+  wwr/index.html
+
+All original HTML, CSS, and image assets have been kept in their assignment folders.
