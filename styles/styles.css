@@ -1,0 +1,166 @@
+
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #F5F7FA;
+    color: #243447;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #17324D;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.3rem;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #2F6690;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #E3B23C;
+}
+
+/* Main content */
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #17324D;
+    border-bottom: 2px solid #3A7D8C;
+    padding-bottom: 8px;
+}
+
+h3 {
+    color: #2F6690;
+}
+
+a {
+    color: #205B85;
+}
+
+a:hover {
+    color: #3A7D8C;
+}
+
+/* Project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.project-card {
+    border: 1px solid #DCEAF4;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #F9FBFD;
+}
+
+.project-card h3 {
+    margin-top: 0;
+}
+
+/* Buttons */
+
+.button {
+    display: inline-block;
+    background-color: #2F6690;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background-color: #17324D;
+}
+
+/* Report */
+
+.report section {
+    margin-bottom: 25px;
+}
+
+.report p {
+    margin-bottom: 16px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #17324D;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #DCEAF4;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    main {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+}
