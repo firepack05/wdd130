@@ -1,5 +1,4 @@
 
-
 /* General page styling */
 
 * {
@@ -82,6 +81,13 @@ a {
 
 a:hover {
     color: #3A7D8C;
+}
+
+/* Keyboard accessibility */
+
+a:focus-visible {
+    outline: 3px solid #E3B23C;
+    outline-offset: 3px;
 }
 
 /* Project cards */
