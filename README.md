@@ -6,10 +6,10 @@ Welcome to my WDD 130 Web Fundamentals portfolio. This repository contains my pe
 ## Published Website
 
 🌐 **Personal Portal:**  
-https://firepack.github.io/wdd130/
+https://firepack05.github.io/wdd130/
 
 📄 **Client and Developer Report:**  
-https://firepack.github.io/wdd130/client_report.html
+https://firepack05.github.io/wdd130/client_report.html
 
 ---
 
